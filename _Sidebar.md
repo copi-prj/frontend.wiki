@@ -1,6 +1,6 @@
 # Category 1
 
-[FRONTEND](https://github.com/sonkkot/frontend/wiki/frontend
+[FRONTEND](https://github.com/sonkkot/frontend/wiki/frontend)
 
 # Category 2
 
