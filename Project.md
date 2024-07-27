@@ -8,7 +8,10 @@
 팀원을 구하기 위해서는 글을 작성할 수 있다.
 제목, 내용, 기술 스택, ㅁㄴㅇ러ㅏㅣㄴㅁㅇ러ㅏㅣㄴㅇㅁㄹ 를 필수로 작성해야 한다.
 
-[AltText](https://github.com/sonkkot/frontend/wiki/스크린샷 2024-07-27 오후 8.22.10.png)
+[AltText1](testPa.png)
+[AltText2](testPa.png)
+[AltText3](https://github.com/sonkkot/frontend/wiki/testPa.png)
+[AltText4](testPa.png)
 
 
 ## 기능 정의서
